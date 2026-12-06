@@ -1,0 +1,10 @@
+flowchart TD
+    T["Customer ticket<br/>message + optional order id"] --> M["Support Manager<br/>(routes at run time, no tools)"]
+    M -->|"complaint or unclear tone"| TR["Triage Analyst<br/>analyze_ticket_urgency"]
+    M -->|"charges, invoices"| B["Billing Specialist<br/>lookup_invoice, detect_duplicate_charge,<br/>billing_faq"]
+    M -->|"app, login, payments"| TE["Technical Specialist<br/>check_system_status, troubleshooting guide"]
+    M -->|"returns, damaged items"| R["Refund Specialist<br/>lookup_order, check_refund_eligibility,<br/>refund_policy"]
+    M -->|"any ticket that needs a reply"| W["Reply Writer<br/>tone_guide, FileWriterTool"]
+    TR & B & TE & R & W -.-> M2["Manager reviews the findings<br/>(asks again if something is missing)"]
+    M2 --> MEMO["Resolution memo<br/>ASSIGNED_TO, FINDINGS, ACTION,<br/>CUSTOMER_REPLY, NEEDS_HUMAN_REVIEW"]
+    MEMO --> H["Human agent reviews and sends"]

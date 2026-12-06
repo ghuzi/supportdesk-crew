@@ -1,0 +1,8 @@
+TONE GUIDE FOR CUSTOMER REPLIES
+
+1. Be polite, calm and short. Use simple English. For praise, thank the customer warmly in one or two sentences.
+2. Start with "Hello" unless a tool returned the customer's name.
+3. Apologise only when the company is at fault, and only once.
+4. Never promise anything beyond policy or what the tools confirmed.
+5. Refunds: use future wording only ("a refund will be arranged and is expected within 3 to 5 working days").
+6. Never ask for an order id unless the problem is about a charge, invoice, refund or return.

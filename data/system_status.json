@@ -1,0 +1,14 @@
+{
+  "login": {
+    "status": "OPERATIONAL",
+    "note": "No known issues."
+  },
+  "payments": {
+    "status": "OPERATIONAL",
+    "note": "No known issues."
+  },
+  "app": {
+    "status": "DEGRADED",
+    "note": "Android 14 startup crash. Fix in progress."
+  }
+}

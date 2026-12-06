@@ -1,0 +1,5 @@
+# Pinned to the versions used during development (Python 3.11 recommended; crewai needs 3.10 to 3.13)
+crewai[google-genai]==1.15.50
+crewai-tools==1.15.50
+pandas>=2.2
+streamlit>=1.50

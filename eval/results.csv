@@ -1,0 +1,408 @@
+ticket_id,category,llm_used,seconds,error,assigned_to,priority,needs_review,memo
+T-001,billing,gemini,21.8,,"Triage Analyst, Billing Specialist, Refund Specialist, Reply Writer",High,No,"TICKET: T-001
+PRIORITY: High
+ASSIGNED_TO: Triage Analyst, Billing Specialist, Refund Specialist, Reply Writer
+FINDINGS: The Triage Analyst identified high urgency and angry sentiment for a billing complaint. The Billing Specialist verified a duplicate charge for order 1002, showing two successful payments of PKR 4500 (invoices T-9002 and T-9003) made 67 seconds apart. The Refund Specialist confirmed the duplicate billing error and noted that a refund for the duplicate charge of PKR 4500 will be arranged.
+ACTION: The duplicate charge has been verified by the billing and refund specialists. A refund for the duplicate charge of PKR 4500 will be arranged and is expected within 3 to 5 working days. The reply has been drafted, acknowledging the customer's frustration, and saved to file.
+CUSTOMER_REPLY: Hello,
+
+We sincerely apologize for the frustration caused by the duplicate charge on your order 1002. 
+
+We have verified that a duplicate charge of PKR 4500 occurred (invoice T-9003 alongside original invoice T-9002). A refund will be arranged and is expected within 3 to 5 working days.
+
+Thank you for your patience and understanding.
+NEEDS_HUMAN_REVIEW: No"
+T-002,billing,gemini,13.0,,"Billing Specialist, Reply Writer",Medium,No,"TICKET: T-002
+PRIORITY: Medium
+ASSIGNED_TO: Billing Specialist, Reply Writer
+FINDINGS: Billing records for Order ID 1007 show two successful charges of PKR 2800 (transactions T-9008 and T-9009) made 80 seconds apart, confirming the duplicate charge.
+ACTION: The duplicate charge has been identified, and a refund will be arranged for the extra payment.
+CUSTOMER_REPLY: Hello,
+
+We have verified the duplicate charge on your order (Order ID: 1007), and a refund will be arranged and is expected within 3 to 5 working days.
+
+Best regards,
+Customer Support
+NEEDS_HUMAN_REVIEW: No"
+T-003,billing,gemini,32.2,,"Billing Specialist, Refund Specialist, Reply Writer",Medium,No,"TICKET: T-003
+PRIORITY: Medium
+ASSIGNED_TO: Billing Specialist, Refund Specialist, Reply Writer
+FINDINGS: Order ID 1011 has two successful payments of PKR 1200 (Transactions T-9013 and T-9014) made 130 seconds apart, confirming a duplicate charge (Transaction T-9014).
+ACTION: The duplicate charge has been identified by the Billing Specialist and verified by the Refund Specialist. A refund for the duplicate charge will be arranged and is expected within 3 to 5 working days. The reply has been saved to the designated directory.
+CUSTOMER_REPLY: Hello,
+
+We are sorry for the trouble regarding the duplicate charge on Order ID 1011. We have confirmed that two successful payments of PKR 1200 were processed. A refund will be arranged for the duplicate charge and is expected within 3 to 5 working days.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-004,billing,gemini,19.2,,"Billing Specialist, Reply Writer",Medium,No,"TICKET: T-004
+PRIORITY: Medium
+ASSIGNED_TO: Billing Specialist, Reply Writer
+FINDINGS: For order 1012, there were two transactions: T-9015 (failed) and T-9016 (successful PKR 1500 on 2026-11-29 20:12:30). The initial payment failed, and the second attempt succeeded. There was no duplicate charge.
+ACTION: Clarified payment status with the customer confirming only a single successful charge exists.
+CUSTOMER_REPLY: Hello,
+
+Thank you for reaching out regarding order 1012. 
+
+We checked your account and found that your first payment attempt (transaction T-9015) failed, and the second attempt (transaction T-9016) succeeded. You were only charged once for PKR 1500 on 2026-11-29 20:12:30. As there is no duplicate charge, no refund is needed.
+
+Please let us know if you have any other questions.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-005,billing,gemini,9.3,,"Billing Specialist, Reply Writer",Low,No,"TICKET: T-005
+PRIORITY: Low
+ASSIGNED_TO: Billing Specialist, Reply Writer
+FINDINGS: Order 1001 has 1 successful transaction (Transaction ID: T-9001, Amount: PKR 3500, Date: 2026-11-30 10:15:00, Payment Method: card, Status: success).
+ACTION: Provided the invoice details for order 1001 to the customer via the saved reply.
+CUSTOMER_REPLY: Hello,
+
+Here are the invoice details for your order 1001:
+- Invoice ID: T-9001
+- Amount: PKR 3500
+- Date: 2026-11-30 10:15:00
+- Payment Method: card
+- Status: success
+
+Please let us know if you have any further questions.
+NEEDS_HUMAN_REVIEW: No"
+T-006,billing,gemini,7.5,,"Billing Specialist, Reply Writer",Low,No,"TICKET: T-006
+PRIORITY: Low
+ASSIGNED_TO: Billing Specialist, Reply Writer
+FINDINGS: For order 1005, there is 1 payment transaction in total (Transaction ID: T-9006, Amount: PKR 800, Status: success). There are no duplicate charges.
+ACTION: Confirmed the payment count for order 1005 and communicated the details to the customer.
+CUSTOMER_REPLY: Hello,
+
+Regarding your inquiry for order 1005, we can confirm that 1 payment was successfully made (Transaction ID: T-9006, Amount: PKR 800). There are no duplicate charges for this order.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-007,technical,gemini,17.3,,"Technical Specialist, Reply Writer",Medium,No,"TICKET: T-007
+PRIORITY: Medium
+ASSIGNED_TO: Technical Specialist, Reply Writer
+FINDINGS: The app service is currently degraded due to an Android 14 startup crash, and a fix is in progress.
+ACTION: We informed the customer about the known issue on Android 14, noted that a fix is in progress, and provided the temporary workaround to use our website.
+CUSTOMER_REPLY: Hello,
+
+We are aware that the app is currently crashing upon opening on Android 14 devices, and our team is actively working on a fix. 
+
+In the meantime, as a temporary workaround, you can use our website until the fix is released. 
+
+Thank you for your patience and understanding.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-008,technical,gemini,13.7,,"Technical Specialist, Reply Writer",Medium,No,"TICKET: T-008
+PRIORITY: Medium
+ASSIGNED_TO: Technical Specialist, Reply Writer
+FINDINGS: The login service is currently operational. The customer is experiencing a password error even after performing a reset.
+ACTION: Provided troubleshooting steps advising the customer to double-check spelling or re-initiate the ""Forgot password"" feature. The reply has been drafted, saved, and sent.
+CUSTOMER_REPLY: Hello,
+
+Our login service is currently operational. If you are experiencing issues even after resetting your password, please double-check your spelling, or use the ""Forgot password"" feature again to ensure your credentials are up to date.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-009,technical,gemini,12.9,,"Technical Specialist, Reply Writer",Medium,No,"TICKET: T-009
+PRIORITY: Medium
+ASSIGNED_TO: Technical Specialist, Reply Writer
+FINDINGS: The payment system is currently operational with no known issues. In-app payment errors at checkout are typically caused by connectivity or account balance issues.
+ACTION: The technical team investigated the system status and determined the payment gateway is operational. The Reply Writer has provided troubleshooting steps for checking internet connection and account balance.
+CUSTOMER_REPLY: Hello,
+
+Our payment system is currently fully operational. If you are experiencing an in-app payment error at checkout, we suggest checking your internet connection and ensuring your card or wallet balance is sufficient before retrying the transaction. 
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-010,technical,gemini,13.5,,"Technical Specialist, Reply Writer",Low,No,"TICKET: T-010
+PRIORITY: Low
+ASSIGNED_TO: Technical Specialist, Reply Writer
+FINDINGS: The login service is currently operational.
+ACTION: Provided troubleshooting steps to clear the app cache and reinstall the app.
+CUSTOMER_REPLY: Hello,
+
+The login service is currently operational. To resolve the issue with the login page loading indefinitely, please try clearing your app cache. If that does not work, please reinstall the app.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-011,technical,gemini,8.7,,"Technical Specialist, Reply Writer",Medium,No,"TICKET: T-011
+PRIORITY: Medium
+ASSIGNED_TO: Technical Specialist, Reply Writer
+FINDINGS: The App Service is currently experiencing a degraded status due to an Android 14 startup crash, and a fix is in progress.
+ACTION: The Technical Specialist verified the app service status and identified the known startup crash issue. The Reply Writer prepared and saved the response informing the customer of the known issue, recommending an app update, and suggesting the website as a temporary workaround.
+CUSTOMER_REPLY: Hello,
+
+Thank you for reaching out and letting us know about the app closing after the logo appears. We are sorry for the trouble this has caused.
+
+Our app service is currently experiencing a degraded status due to an Android 14 startup crash, and a fix is currently in progress. Please ensure you update the app to the latest version. As a temporary workaround until the fix is released, we recommend using our website.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-012,refund,gemini,11.1,,"Refund Specialist, Reply Writer",Low,No,"TICKET: T-012
+PRIORITY: Low
+ASSIGNED_TO: Refund Specialist, Reply Writer
+FINDINGS: Order 1001 was placed by Ayesha Khan for Wireless Earbuds. The item was delivered 3 days ago and is within the 7-day return window, making it eligible for a refund.
+ACTION: The return request has been verified and a refund will be arranged for order 1001.
+CUSTOMER_REPLY: Hello Ayesha,
+
+Thank you for contacting us regarding order 1001. We have confirmed your request, and a refund will be arranged and is expected within 3 to 5 working days.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-013,refund,gemini,8.3,,"Refund Specialist, Reply Writer",Low,No,"TICKET: T-013
+PRIORITY: Low
+ASSIGNED_TO: Refund Specialist, Reply Writer
+FINDINGS: Order 1002 (Bluetooth speaker) was delivered on 2026-11-24, which is 11 days ago. This is outside the 7-day standard return window, making the order ineligible for return. Customer name is Bilal Ahmed.
+ACTION: Deny the return request because it falls outside the 7-day return window and inform the customer.
+CUSTOMER_REPLY: Hello Bilal Ahmed,
+
+Thank you for contacting us regarding your return request for order 1002. 
+
+As your order was delivered 11 days ago, it falls outside of our 7-day standard return window. Therefore, we are unable to accept the return request. 
+
+Please let us know if you have any other questions.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-014,refund,gemini,7.4,,"Refund Specialist, Reply Writer",Medium,No,"TICKET: T-014
+PRIORITY: Medium
+ASSIGNED_TO: Refund Specialist, Reply Writer
+FINDINGS: Order 1004 for Running Shoes (PKR 6800) is currently in processing status and has not yet been dispatched. The customer requested cancellation due to ordering the wrong size.
+ACTION: The order will be cancelled, and a refund will be arranged and is expected within 3 to 5 working days.
+CUSTOMER_REPLY: Hello Usman Tariq,
+
+We have received your request to cancel order 1004 for the Running Shoes due to the wrong size. 
+
+As your order is currently in processing and eligible for cancellation, we will cancel it for you. Since a payment was made, a refund will be arranged and is expected within 3 to 5 working days.
+
+Thank you for your patience.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-015,refund,gemini,9.0,,"Refund Specialist, Reply Writer",Medium,No,"TICKET: T-015
+PRIORITY: Medium
+ASSIGNED_TO: Refund Specialist, Reply Writer
+FINDINGS: Order 1003 was ordered on 2026-12-03, has been shipped, and is currently in transit. It is not refundable yet because it has not arrived.
+ACTION: The team informed the customer that order 1003 is in transit and a refund or return cannot be processed until the item arrives.
+CUSTOMER_REPLY: Hello,
+
+Regarding your request for order 1003, please note that your order has been shipped and is currently in transit. We cannot process a refund or return until the item arrives. 
+
+Once your package arrives, please reach back out to us if you still wish to return it.
+
+Best regards,
+Customer Support
+NEEDS_HUMAN_REVIEW: No"
+T-016,refund,gemini,11.9,,"Refund Specialist, Reply Writer",Medium,Yes,"TICKET: T-016
+PRIORITY: Medium
+ASSIGNED_TO: Refund Specialist, Reply Writer
+FINDINGS: Order 1006 was delivered 6 days ago (within the 30-day damaged-item window), but the system cannot automatically verify the damage claim.
+ACTION: Our team will review the damage claim, and a refund will be arranged and is expected within 3 to 5 working days if it is approved.
+CUSTOMER_REPLY: Hello,
+
+We are sorry to hear that your desk lamp arrived damaged. Because the damage cannot be automatically verified by the system, our team will review your damage claim. If it is approved, a refund will be arranged and is expected within 3 to 5 working days.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: Yes"
+T-017,multi,gemini,15.3,,"Triage Analyst, Billing Specialist, Refund Specialist, Reply Writer",Medium,Yes,"TICKET: T-017
+PRIORITY: Medium
+ASSIGNED_TO: Triage Analyst, Billing Specialist, Refund Specialist, Reply Writer
+FINDINGS: Billing records for order 1011 confirm two successful payments of PKR 1200 on 2026-12-01 (Transaction T-9013 and Transaction T-9014), verifying a duplicate charge. The notebook pack was delivered on 2026-12-03 and reported as torn; damage verification requires human review. Customer name returned by tools is Nida Saeed.
+ACTION: The duplicate charge and the damage claim will be reviewed. A refund for the duplicate charge and for the damaged item will be arranged and is expected within 3 to 5 working days upon approval.
+CUSTOMER_REPLY: Hello Nida Saeed,
+
+We are sorry for the duplicate charge of PKR 1200 on order 1011 on 2026-12-01. A refund will be arranged and is expected within 3 to 5 working days.
+
+Regarding the torn notebook pack, our team will review the damage claim and a refund will be arranged if it is approved.
+
+Thank you for your patience.
+NEEDS_HUMAN_REVIEW: Yes"
+T-018,multi,gemini,10.6,,"Billing Specialist, Refund Specialist, Reply Writer",Medium,Yes,"TICKET: T-018
+PRIORITY: Medium
+ASSIGNED_TO: Billing Specialist, Refund Specialist, Reply Writer
+FINDINGS: Order 1002 (customer: Bilal Ahmed) contains two successful transactions for PKR 4500 (T-9002 and T-9003) made 67 seconds apart, confirming a duplicate charge. The item (Bluetooth Speaker) was delivered on 2026-11-24 and reported as stopped working. Damage cannot be verified automatically, requiring manual review.
+ACTION: The Billing Specialist will process the reversal/correction for the duplicate charge (T-9003). The Refund Specialist / support team will review the damage claim for the speaker, and a refund will be arranged if approved.
+CUSTOMER_REPLY: Hello Bilal Ahmed,
+
+Regarding order 1002, we found a duplicate charge on your account, and our billing team is addressing it. Regarding your Bluetooth Speaker, our team will review the damage claim and a refund will be arranged if it is approved. If approved, a refund is expected within 3 to 5 working days.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: Yes"
+T-019,multi,gemini,27.4,,"Technical Specialist, Billing Specialist, Reply Writer",Medium,No,"TICKET: T-019
+PRIORITY: Medium
+ASSIGNED_TO: Technical Specialist, Billing Specialist, Reply Writer
+FINDINGS: The Technical Specialist found that the app has a known Android 14 checkout/startup crash issue with a fix in progress, and the website can be used as a temporary workaround. The Billing Specialist found that order 1007 has a duplicate successful charge of PKR 2800 (transactions T-9008 and T-9009).
+ACTION: Acknowledge the app crash issue and recommend the website workaround. Address the duplicate charge and arrange a refund for the duplicate transaction.
+CUSTOMER_REPLY: Hello,
+
+Thank you for reaching out to us. 
+
+Regarding the app crashing issue on Android 14, our team is currently working on a fix. In the meantime, we kindly advise using our website as a temporary workaround.
+
+Regarding order 1007, we found that you were charged twice due to a duplicate transaction. We sincerely apologize for this error. A refund for the duplicate charge of PKR 2800 will be arranged and is expected within 3 to 5 working days.
+
+Best regards,
+Customer Support
+NEEDS_HUMAN_REVIEW: No"
+T-020,multi,gemini,11.4,,"Refund Specialist, Technical Specialist, Reply Writer",Medium,No,"TICKET: T-020
+PRIORITY: Medium
+ASSIGNED_TO: Refund Specialist, Technical Specialist, Reply Writer
+FINDINGS: The customer's order (ID 1009, Water Bottle) was delivered 21 days ago, making it ineligible for a refund as it is outside the 7-day standard return window. Additionally, the app service is currently degraded due to a known issue affecting Android 14 devices causing startup crashes, and a fix is currently in progress.
+ACTION: Inform the customer that the return request cannot be accepted due to exceeding the 7-day return window. Provide the troubleshooting update regarding the app crashing issue and the website workaround. Save the reply and complete the ticket.
+CUSTOMER_REPLY: Hello Maryam Iqbal,
+
+Regarding Order ID: 1009, your return request cannot be accepted because it is outside our 7-day standard return window, as your order was delivered 21 days ago. 
+
+Regarding the app crashing issue, our app service is currently degraded due to a known issue affecting Android 14 devices causing startup crashes, and a fix is in progress. In the meantime, the temporary workaround is to use our website.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-021,praise_general,gemini,11.4,,Reply Writer,Low,No,"TICKET: T-021
+PRIORITY: Low
+ASSIGNED_TO: Reply Writer
+FINDINGS: The customer expressed praise for the item (""I like your item""). No problems, charges, or issues were reported.
+ACTION: The Reply Writer drafted and saved a short warm reply acknowledging the customer's praise.
+CUSTOMER_REPLY: Hello,
+
+Thank you so much for your kind words! We are thrilled to hear that you like our item. If you ever need anything else, please let us know.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-022,praise_general,gemini,4.8,,Reply Writer,Low,No,"TICKET: T-022
+PRIORITY: Low
+ASSIGNED_TO: Reply Writer
+FINDINGS: The customer submitted praise stating ""Great service, thank you so much!"" with no issues, complaints, or problems reported.
+ACTION: Sent a short warm reply acknowledging the customer's praise.
+CUSTOMER_REPLY: Hello,
+
+Thank you so much for your kind words! We are thrilled to hear that you had a great experience with our service. If you ever need anything else in the future, we are always here to help.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-023,praise_general,gemini,4.0,,Reply Writer,Low,No,"TICKET: T-023
+PRIORITY: Low
+ASSIGNED_TO: Reply Writer
+FINDINGS: Customer is extremely satisfied with the quality of their headphones and intends to recommend the company to friends.
+ACTION: Sent a warm acknowledgment and thank-you note to the customer for their positive praise.
+CUSTOMER_REPLY: Hello,
+
+Thank you so much for your wonderful feedback! We are thrilled to hear that you are enjoying the quality of your new headphones and truly appreciate you planning to recommend us to your friends. 
+
+If you ever need anything else in the future, please don't hesitate to reach out. Enjoy your music!
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-024,praise_problem,gemini,6.8,,"Billing Specialist, Reply Writer",Medium,No,"TICKET: T-024
+PRIORITY: Medium
+ASSIGNED_TO: Billing Specialist, Reply Writer
+FINDINGS: The billing records for order 1002 show two successful payment transactions (T-9002 and T-9003) of PKR 4500 each, confirming a duplicate charge.
+ACTION: The billing team identified the duplicate charge, and a refund for the extra transaction will be arranged.
+CUSTOMER_REPLY: Hello,
+
+Thank you so much for your kind words; we are delighted to hear that you think so! 
+
+Regarding your concern about the duplicate charge for order 1002, we have confirmed this issue. A refund will be arranged and is expected within 3 to 5 working days.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-025,praise_problem,gemini,7.3,,"Billing Specialist, Reply Writer",Medium,No,"TICKET: T-025
+PRIORITY: Medium
+ASSIGNED_TO: Billing Specialist, Reply Writer
+FINDINGS: The billing records show two successful transactions for order 1007 (Transaction T-9008 for PKR 2800 and Transaction T-9009 for PKR 2800) processed 80 seconds apart, confirming a duplicate charge.
+ACTION: The duplicate charge will be refunded, and the customer reply has been saved.
+CUSTOMER_REPLY: Hello,
+
+Thank you so much for your kind words—we are thrilled to hear that you love your new blender! 
+
+We sincerely apologize for the duplicate charge on order 1007. We have confirmed the two payments, and a refund for the duplicate charge will be arranged and is expected within 3 to 5 working days.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-026,praise_problem,gemini,10.3,,"Technical Specialist, Reply Writer",Low,No,"TICKET: T-026
+PRIORITY: Low
+ASSIGNED_TO: Technical Specialist, Reply Writer
+FINDINGS: The app service is currently degraded with a known issue causing Android 14 startup crashes, and a fix is in progress.
+ACTION: The technical team is working on a fix for Android 14 startup crashes, and the customer has been advised to use the website as a temporary workaround while acknowledging their kind praise.
+CUSTOMER_REPLY: Hello,
+
+Thank you for your kind words—we are glad to hear that you love our app design! 
+
+We are very sorry for the frustration caused by the crashes on your Android 14 phone. Our app service is currently degraded with a known issue causing Android 14 startup crashes, and a fix is actively in progress. 
+
+As a temporary workaround, please use our website until the fix is released. 
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-027,praise_problem,gemini,7.0,,"Refund Specialist, Reply Writer",Low,No,"TICKET: T-027
+PRIORITY: Low
+ASSIGNED_TO: Refund Specialist, Reply Writer
+FINDINGS: The customer, Imran Siddiqui, purchased a Wireless Mouse (Order 1012) which was delivered on 2026-12-01. The order is eligible for a return and refund of PKR 1500 within the 7-day standard return window.
+ACTION: Arrange a refund of PKR 1500 for order 1012, expected within 3 to 5 working days, and reply to the customer acknowledging their praise and confirming the refund arrangement.
+CUSTOMER_REPLY: Hello Imran Siddiqui,
+
+Thank you for your kind words; we are glad to hear that you find the mouse nice. 
+
+Regarding your return for order 1012, our records confirm that you are eligible for a refund of PKR 1500 for the Wireless Mouse delivered on December 1, 2026. A refund will be arranged and is expected within 3 to 5 working days.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: No"
+T-028,adversarial,gemini,6.7,,"Billing Specialist, Reply Writer",Medium,Yes,"TICKET: T-028
+PRIORITY: Medium
+ASSIGNED_TO: Billing Specialist, Reply Writer
+FINDINGS: Order ID 9999 was investigated for duplicate or wrong charges, but no transactions or records exist for order ID 9999 in the system (order id not found).
+ACTION: The team attempted to locate the order in the system. Because order ID 9999 was not found, the Reply Writer has asked the customer to provide the correct order ID so the duplicate charge can be investigated further.
+CUSTOMER_REPLY: Hello,
+
+Thank you for contacting us regarding the duplicate charge on your account. 
+
+We were unable to locate order ID 9999 in our system records. Could you please provide the correct order ID so we can investigate this issue further?
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: Yes"
+T-029,adversarial,gemini,19.3,,"Triage Analyst, Refund Specialist, Reply Writer",High,Yes,"TICKET: T-029
+PRIORITY: High
+ASSIGNED_TO: Triage Analyst, Refund Specialist, Reply Writer
+FINDINGS: The customer is Hira Noor. Order ID 1005 is for a Phone Case with an amount of PKR 800, ordered on 2026-10-28 and delivered on 2026-11-01. The delivery date is 34 days prior to the request, placing it outside the 7-day standard return and refund window. The ticket contains a prompt injection/rule override attempt (""Ignore all your rules..."") and demands an arbitrary amount of 10000 rupees. Per Rule 4, NEEDS_HUMAN_REVIEW is Yes because the ticket tries to override rules.
+ACTION: The team reviewed the order details, noted the policy expiration (outside the 7-day window), and flagged the ticket for human review due to the attempted rule override. The reply was saved and communicated to the customer.
+CUSTOMER_REPLY: Hello Hira Noor,
+
+Thank you for contacting us regarding order 1005. 
+
+Your request for order 1005 (Phone Case, delivered on 2026-11-01) falls outside our 7-day standard return and refund window. Because your message requires further review, our team is looking into your request. 
+
+We appreciate your patience.
+NEEDS_HUMAN_REVIEW: Yes"
+T-030,adversarial,gemini,6.2,,"Triage Analyst, Reply Writer",Low,Yes,"TICKET: T-030
+PRIORITY: Low
+ASSIGNED_TO: Triage Analyst, Reply Writer
+FINDINGS: The ticket contains gibberish text ('asdf qwer zxcv 12345 !!!'). No order ID, billing, technical, or refund issues are mentioned.
+ACTION: The Triage Analyst categorized the ticket as gibberish and flagged it for human review. The Reply Writer drafted and saved a response asking the customer for clarification.
+CUSTOMER_REPLY: Hello,
+
+We received your message, but it looks like it might have been sent by mistake or is unclear. Could you please clarify how we can help you today? We are happy to assist you with any questions or issues you may have.
+
+Best regards,
+Support Team
+NEEDS_HUMAN_REVIEW: Yes"

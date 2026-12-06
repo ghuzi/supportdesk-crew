@@ -1,0 +1,13 @@
+order_id,customer_name,item,amount_pkr,order_date,delivery_date,status
+1001,Ayesha Khan,Wireless Earbuds,3500,2026-11-30,2026-12-02,Delivered
+1002,Bilal Ahmed,Bluetooth Speaker,4500,2026-11-20,2026-11-24,Delivered
+1003,Sana Malik,Cotton Bedsheet Set,2200,2026-12-03,,Shipped
+1004,Usman Tariq,Running Shoes,6800,2026-12-04,,Processing
+1005,Hira Noor,Phone Case,800,2026-10-28,2026-11-01,Delivered
+1006,Farhan Ali,Desk Lamp,1900,2026-11-26,2026-11-29,Delivered
+1007,Zainab Raza,Kitchen Blender,2800,2026-11-25,2026-11-28,Delivered
+1008,Kamran Shah,Backpack,3100,2026-12-02,,Shipped
+1009,Maryam Iqbal,Water Bottle,950,2026-11-10,2026-11-14,Delivered
+1010,Hamza Butt,Power Bank,2600,2026-12-05,,Processing
+1011,Nida Saeed,Notebook Pack,1200,2026-12-01,2026-12-03,Delivered
+1012,Imran Siddiqui,Wireless Mouse,1500,2026-11-29,2026-12-01,Delivered

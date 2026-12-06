@@ -1,0 +1,9 @@
+TROUBLESHOOTING GUIDE
+
+1. Cannot log in: check email and password spelling, then use "Forgot password" to reset it.
+2. Login screen keeps loading: clear the app cache or reinstall the app.
+3. App crashes on startup: update the app to the latest version.
+4. Known issue: Android 14 devices may crash on startup. A fix is in progress. Temporary workaround: use the website until the fix is released.
+5. In-app payment error: check internet connection and card or wallet balance, then retry.
+6. Payment retried twice by mistake: wait a few minutes before retrying so the same payment is not attempted twice.
+7. App is slow or freezing: close other apps, restart the phone and check for an app update.

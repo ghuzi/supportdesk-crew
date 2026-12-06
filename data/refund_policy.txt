@@ -1,0 +1,8 @@
+REFUND POLICY (SupportDesk)
+
+1. Standard refund: an order can be returned for a refund within 7 days of delivery.
+2. Damaged or defective items: a claim is accepted within 30 days of delivery. The system cannot verify damage, so every damage claim needs human review.
+3. Orders in Processing status can be cancelled before dispatch.
+4. Orders in Shipped status are not refundable yet. The customer should wait for delivery and then request a return.
+5. Orders delivered more than 30 days ago are not eligible for a refund.
+6. The system never processes refunds itself. Approved refunds are arranged by the team and are expected within 3 to 5 working days.

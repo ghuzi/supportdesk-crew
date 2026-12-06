@@ -1,0 +1,22 @@
+BILLING FAQ
+
+Q1: I was charged twice for one order. What should I do?
+A1: Duplicate charges are checked using the transaction records. If two successful payments for the same order and amount happened within a few minutes, the extra charge is arranged for refund.
+
+Q2: My payment failed but I was charged.
+A2: A failed payment is not a charge. If a retry succeeded afterwards, only the successful payment counts.
+
+Q3: How long does a refund take?
+A3: A refund is expected within 3 to 5 working days after it is arranged.
+
+Q4: Where can I find my invoice?
+A4: Each successful payment has a transaction id (for example T-9001) linked to your order id.
+
+Q5: Which payment methods do you accept?
+A5: We accept card and wallet payments.
+
+Q6: Will the refund go back to my original payment method?
+A6: Yes. An approved refund is returned to the same card or wallet that was used for the payment.
+
+Q7: I see two entries for one order but only one was successful.
+A7: Only successful transactions are real charges. A failed entry followed by a successful retry is a single charge.
